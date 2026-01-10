@@ -128,7 +128,7 @@ export default function Footer() {
           <div className="absolute -top-px left-1/2 transform -translate-x-1/2 w-32 h-px bg-gradient-to-r from-transparent via-accent2/50 via-primary/50 to-transparent"></div>
 
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Company. All rights reserved.
+            © {new Date().getFullYear()}. Developed by Artl Studio, LLC
           </p>
           <div className="flex gap-6 text-sm">
             {[
