@@ -25,9 +25,9 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center space-x-2 group">
           <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-accent2 shadow-lg shadow-primary/30 group-hover:shadow-accent2/50 transition-all duration-300 group-hover:scale-110">
-            <span className="text-xl font-bold text-primary-foreground">C</span>
+            <span className="text-xl font-bold text-primary-foreground">V</span>
           </div>
-          <span className="text-xl font-semibold group-hover:text-accent2 transition-colors duration-300">Company</span>
+          <span className="text-xl font-semibold group-hover:text-accent2 transition-colors duration-300">Vertex</span>
         </Link>
 
         {/* Desktop Navigation */}
